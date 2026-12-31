@@ -1,0 +1,12 @@
+
+28/12/26, 10:15 AM - Supervisor: We need to finish the registration module by Wednesday.
+
+28/12/26, 10:18 AM - Ali: I'll handle the backend.
+
+28/12/26, 10:20 AM - Sara: I can work on the frontend.
+
+28/12/26, 10:25 AM - Supervisor: Ahmed, prepare the database schema by tomorrow.
+
+28/12/26, 10:30 AM - Ali: I have completed the login page.
+
+28/12/26, 10:35 AM - Sara: The frontend still needs some improvements.

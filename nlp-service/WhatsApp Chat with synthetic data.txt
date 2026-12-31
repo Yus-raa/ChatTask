@@ -1,0 +1,6 @@
+12/28/26, 12:55 PM - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. *Learn more*
+12/28/26, 12:55 PM - You created this group
+12/28/26, 12:57 PM - Maroosha CMIT: @⁨yushh⁩ please create the login and registration UI. Deadline is 30 December.
+12/28/26, 12:57 PM - yushh: Sure, I'll do that.
+12/28/26, 12:58 PM - yushh: @⁨Maroosha CMIT⁩ plz review the existing database schema and suggest improvements by tomorrow evening.
+12/28/26, 12:59 PM - Maroosha CMIT: @⁨yushh⁩ ok I'll do that

@@ -1,0 +1,2 @@
+28/12/2026, 10:00 - Ali: The payment receipt email is not being sent.
+28/12/2026, 10:01 - Sara: I'll look into it.

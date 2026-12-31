@@ -1,0 +1,129 @@
+28/12/2026, 09:02 - Project Interns 🚀: Good morning everyone! Let's use this group to coordinate our internship project for the task management demo.
+28/12/2026, 09:04 - Ayesha: Morning! I'll organize today's work and keep track of the tasks.
+28/12/2026, 09:06 - Hamza: Are we still building the inventory management web app?
+28/12/2026, 09:07 - Ayesha: Yes. The main modules are authentication, inventory, dashboard and reports.
+28/12/2026, 09:10 - Ayesha: @Bilal please create the login and registration UI. Deadline is 30 December.
+28/12/2026, 09:11 - Bilal: Sure, I'll do that.
+28/12/2026, 09:13 - Ayesha: Sara, review the existing database schema and suggest improvements by tomorrow evening.
+28/12/2026, 09:14 - Sara: Okay, I'll check the relationships and indexes.
+28/12/2026, 09:16 - Ayesha: Hamza, set up the Express server and connect it to MongoDB. Please finish the initial setup by 31 December. High priority.
+28/12/2026, 09:17 - Hamza: Got it. I'll start with the server structure.
+28/12/2026, 09:20 - Usman: I'll prepare the project README and installation instructions by 2 January.
+28/12/2026, 09:22 - Ayesha: Great. I'll work on the dashboard layout. No deadline for mine yet; I'll share it after the first draft.
+28/12/2026, 09:35 - Bilal: Does the login page need password reset too?
+28/12/2026, 09:37 - Ayesha: Yes, include a forgot-password screen as part of the authentication UI.
+28/12/2026, 10:05 - Hamza: Server folder is created. MongoDB connection is not working yet.
+28/12/2026, 10:08 - Ayesha: Please investigate the connection issue today and share the error details.
+28/12/2026, 10:09 - Hamza: Okay, I'll check the environment variables.
+28/12/2026, 11:20 - Sara: I found that the products collection is missing a category reference. I'll document the suggested schema changes by tomorrow.
+28/12/2026, 11:22 - Ayesha: Thanks. Please include that in your schema review task.
+28/12/2026, 12:15 - Usman: Anyone wants lunch? 😄
+28/12/2026, 12:16 - Bilal: Yes, after I push the first UI commit.
+28/12/2026, 14:40 - Bilal: Login and registration screens are ready. Forgot-password screen is still pending.
+28/12/2026, 14:42 - Ayesha: Please complete the forgot-password screen too before marking the task done.
+28/12/2026, 16:10 - Hamza: MongoDB connection issue fixed. Server is now connecting successfully.
+28/12/2026, 16:12 - Hamza: I'll add the initial API routes tomorrow.
+28/12/2026, 16:14 - Ayesha: Good. The connection issue can be marked resolved. API routes are a separate task; Hamza, please complete the product CRUD routes by 2 January.
+29/12/2026, 09:05 - Sara: Database schema review is complete. I have added the category reference and some validation suggestions to the document.
+29/12/2026, 09:07 - Ayesha: Great, Sara. Mark the schema review as completed.
+29/12/2026, 09:15 - Bilal: Forgot-password screen is also done. Pushed all authentication UI changes.
+29/12/2026, 09:17 - Ayesha: Thanks Bilal, authentication UI is completed. Please now write basic component tests by 3 January.
+29/12/2026, 09:20 - Bilal: Sure.
+29/12/2026, 10:30 - Usman: README first draft is ready. I still need to add screenshots.
+29/12/2026, 10:32 - Ayesha: Keep it in progress until screenshots and installation steps are included.
+29/12/2026, 11:00 - Hamza: I need clarification: should product CRUD include delete functionality?
+29/12/2026, 11:02 - Ayesha: Yes, include create, read, update and delete.
+29/12/2026, 13:45 - Ayesha: Small change: Bilal, please hand over the component tests to Sara. Sara, can you take them over and finish by 4 January?
+29/12/2026, 13:48 - Sara: Yes, I'll take the component tests.
+29/12/2026, 15:10 - Hamza: Product create and read routes are working. Update and delete are remaining.
+29/12/2026, 15:12 - Ayesha: Keep the CRUD task in progress.
+30/12/2026, 09:00 - Bilal: Authentication UI has been tested on mobile and desktop. Everything looks fine.
+30/12/2026, 09:03 - Ayesha: Please don't forget to share the final screenshots in the project folder.
+30/12/2026, 10:25 - Usman: README now has installation instructions and screenshots. Done from my side.
+30/12/2026, 10:27 - Ayesha: README task completed. Thanks!
+30/12/2026, 11:30 - Hamza: Update and delete routes are now working. I'll test the API responses.
+30/12/2026, 11:35 - Hamza: Actually, I found a validation bug in the update route. Need another day.
+30/12/2026, 11:37 - Ayesha: Okay, revise the CRUD deadline to 3 January. Please fix the validation bug and test all four operations.
+30/12/2026, 13:00 - Sara: I started the component tests. Some components don't have stable test IDs.
+30/12/2026, 13:05 - Ayesha: Please list the affected components and coordinate with Bilal if you need UI changes.
+30/12/2026, 14:10 - Bilal: I can help with the test IDs. Sara, send me the component names.
+30/12/2026, 14:12 - Sara: I'll send them in a few minutes.
+31/12/2026, 09:10 - Ayesha: Hamza, any update on the validation bug?
+31/12/2026, 09:15 - Hamza: Fixed it. All four product CRUD operations are passing my manual tests.
+31/12/2026, 09:17 - Ayesha: Please add automated API tests as well, and then mark the CRUD task complete.
+31/12/2026, 10:00 - Sara: I sent Bilal the list of components needing test IDs.
+31/12/2026, 10:20 - Bilal: Added the test IDs. Sara, you can continue now.
+31/12/2026, 12:30 - Usman: Should I prepare the deployment guide too?
+31/12/2026, 12:32 - Ayesha: Yes, Usman, please prepare a deployment guide by 5 January. Medium priority.
+31/12/2026, 14:00 - Hamza: Automated API tests are added and passing. Product CRUD is complete.
+31/12/2026, 14:02 - Ayesha: Mark product CRUD completed. Great work!
+01/01/2027, 09:30 - Sara: Component tests are passing for the login and registration components. Forgot-password tests are still pending.
+01/01/2027, 09:35 - Bilal: I noticed the dashboard navigation link is broken on mobile. I'll fix it today.
+01/01/2027, 09:37 - Ayesha: Bilal, please fix the mobile navigation issue by today at 5 PM. High priority.
+01/01/2027, 10:00 - Sara: I'll finish the remaining forgot-password tests by 4 January as planned.
+01/01/2027, 11:15 - Hamza: Can someone check whether we need pagination in the product list?
+01/01/2027, 11:20 - Ayesha: Yes, we need pagination. Hamza, add pagination to the product listing API by 5 January.
+01/01/2027, 13:00 - Usman: Deployment guide outline is ready. I'll add environment setup and deployment steps.
+01/01/2027, 15:45 - Bilal: Mobile navigation issue fixed and tested.
+01/01/2027, 15:47 - Ayesha: Thanks, mark it completed.
+02/01/2027, 09:10 - Ayesha: We need a short demo presentation. Usman, please prepare 5 slides explaining the project workflow by 6 January.
+02/01/2027, 09:12 - Usman: Okay, I'll add that to my work.
+02/01/2027, 10:30 - Sara: Component tests are almost complete. I need Bilal to confirm one validation message.
+02/01/2027, 10:35 - Bilal: The message should say 'Please enter a valid email address'. I'll confirm it in the UI.
+02/01/2027, 13:40 - Hamza: Pagination is implemented locally. I'll push it after checking edge cases.
+02/01/2027, 14:00 - Ayesha: Please push it by tomorrow so we can review it.
+02/01/2027, 16:20 - Usman: Deployment guide is complete. I included the environment variables section but no secret values.
+03/01/2027, 09:00 - Ayesha: Usman, deployment guide is received. I'll review it today.
+03/01/2027, 09:30 - Hamza: Pagination tests passed. Code is pushed.
+03/01/2027, 09:32 - Ayesha: Great, pagination task completed.
+03/01/2027, 11:00 - Sara: All component tests are now passing.
+03/01/2027, 11:05 - Ayesha: Component testing completed. Thank you!
+03/01/2027, 12:10 - Ayesha: We also need a simple inventory summary chart on the dashboard. Bilal, can you add it by 7 January?
+03/01/2027, 12:15 - Bilal: Yes, I'll create a chart for low-stock and available products.
+03/01/2027, 14:00 - Usman: I can review the deployment guide if needed.
+03/01/2027, 14:05 - Ayesha: Please review your own guide for now; I'll share feedback if anything is missing.
+04/01/2027, 09:20 - Ayesha: The deployment guide needs a section about rollback steps. Usman, please add it by 5 January.
+04/01/2027, 09:25 - Usman: Sure, I'll update it.
+04/01/2027, 10:40 - Hamza: I can help Bilal with the dashboard chart if the API data is ready.
+04/01/2027, 10:45 - Ayesha: Hamza, please prepare the dashboard summary API endpoint by 6 January. Bilal will handle the chart UI.
+04/01/2027, 13:15 - Bilal: Chart UI draft is ready, waiting for the summary API.
+04/01/2027, 15:30 - Usman: Added rollback steps to the deployment guide. Updated version uploaded.
+04/01/2027, 15:35 - Ayesha: Deployment guide completed.
+05/01/2027, 09:00 - Hamza: Dashboard summary API endpoint is ready for review.
+05/01/2027, 09:10 - Ayesha: I'll review it today. Hamza, please also add error handling for missing inventory data by 6 January.
+05/01/2027, 11:30 - Bilal: Connected the chart UI to the summary API. Need to adjust the empty-state message.
+05/01/2027, 11:35 - Ayesha: Bilal, please finish the empty-state message and chart styling by 7 January.
+05/01/2027, 14:00 - Sara: I can review the dashboard once the chart is ready.
+05/01/2027, 14:05 - Ayesha: Sara, please do a dashboard usability review by 8 January and report any issues.
+05/01/2027, 16:00 - Hamza: Added error handling for missing inventory data. Dashboard API is ready.
+06/01/2027, 09:15 - Ayesha: Hamza, dashboard API is approved. Mark it completed.
+06/01/2027, 10:00 - Bilal: Empty-state message and styling are done. Chart is ready.
+06/01/2027, 10:05 - Ayesha: Dashboard chart task completed.
+06/01/2027, 13:30 - Usman: Demo slides are ready. Please review them.
+06/01/2027, 13:35 - Ayesha: I'll review the slides by tomorrow.
+07/01/2027, 09:00 - Sara: Dashboard usability review found two issues: chart labels overlap on small screens and the empty state needs more explanation.
+07/01/2027, 09:05 - Ayesha: Bilal, please fix the chart labels by 8 January. I'll handle the empty-state wording.
+07/01/2027, 09:08 - Bilal: Okay, I'll fix the responsive labels.
+07/01/2027, 10:00 - Ayesha: I'll update the empty-state wording today.
+07/01/2027, 12:00 - Usman: Any feedback on the slides?
+07/01/2027, 12:05 - Ayesha: Slides look good. Please add one slide about testing results by 8 January.
+07/01/2027, 14:20 - Ayesha: The final review meeting is on 9 January at 11 AM. Everyone please be ready.
+07/01/2027, 14:22 - Hamza: Is the meeting task assigned to someone?
+07/01/2027, 14:25 - Ayesha: No individual owner. Everyone should attend.
+07/01/2027, 15:40 - Bilal: Responsive chart labels fixed.
+07/01/2027, 15:42 - Ayesha: Great, chart label issue completed.
+08/01/2027, 09:00 - Usman: Added the testing results slide. Presentation is complete.
+08/01/2027, 09:05 - Ayesha: Thanks, mark the demo presentation completed.
+08/01/2027, 10:30 - Ayesha: Sara, please check the final build and prepare a short QA report by 9 January.
+08/01/2027, 10:35 - Sara: I'll do the final QA pass.
+08/01/2027, 13:00 - Ayesha: Reminder: everyone should push their latest changes before the review meeting.
+08/01/2027, 13:05 - Hamza: Does that mean I should merge the branches too?
+08/01/2027, 13:08 - Ayesha: Let's discuss merging in the meeting. For now, just push your changes.
+08/01/2027, 15:00 - Bilal: All my latest changes are pushed.
+08/01/2027, 15:10 - Hamza: Mine are pushed too.
+09/01/2027, 09:30 - Sara: Final QA report is ready. I found one minor issue with the report export button.
+09/01/2027, 09:35 - Ayesha: Sara, please document the issue and assign it to Hamza for a fix by 10 January.
+09/01/2027, 09:40 - Hamza: I'll fix the report export issue by tomorrow.
+09/01/2027, 11:00 - Ayesha: Reminder: final review meeting at 11 AM today.
+09/01/2027, 12:10 - Hamza: Report export issue fixed and tested.
+09/01/2027, 12:15 - Ayesha: Great, mark it completed. Thanks everyone!

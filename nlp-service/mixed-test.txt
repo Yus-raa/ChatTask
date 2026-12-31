@@ -1,0 +1,7 @@
+12/31/26, 11:00 AM - Maroosha: @Sara please review the database schema and share suggestions by 5 January.
+12/31/26, 11:01 AM - Ali: @yushh login page ki validation fix kar do, 5 January tak.
+12/31/26, 11:02 AM - Sara: Main API documentation complete kar loon gi by 6 January.
+12/31/26, 11:03 AM - Maroosha: @Ali @Hamza please deployment checklist complete kar do by 7 January.
+12/31/26, 11:04 AM - Ali: Okay, I'll do that.
+12/31/26, 11:05 AM - Hamza: API tests are passing now.
+12/31/26, 11:06 AM - Sara: Thank you everyone!

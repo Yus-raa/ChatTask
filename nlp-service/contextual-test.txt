@@ -1,0 +1,6 @@
+12/28/26, 01:00 PM - Maroosha CMIT: The login page still doesn't have validation.
+12/28/26, 01:01 PM - Ali: I'll look into it.
+12/28/26, 01:02 PM - Maroosha CMIT: Please make sure this gets fixed before Friday.
+12/28/26, 01:03 PM - Ali: Sure, I'll handle it.
+12/28/26, 01:05 PM - Sara: The dashboard charts are not displaying properly.
+12/28/26, 01:06 PM - Sara: I'll investigate the chart issue.

@@ -1,0 +1,7 @@
+28/12/2026, 10:00 - Ali: Sara yar kal tak report bhej dena
+28/12/2026, 10:01 - Sara: theek hai kar dungi
+28/12/2026, 10:02 - Ali: maine login page bana diya hai
+28/12/2026, 10:03 - Sara: koi server check kar le please
+28/12/2026, 10:04 - Bilal: main aaj API test kar leta hun
+28/12/2026, 10:05 - Ali: Bilal presentation ki slides Friday se pehle ready karni hain
+28/12/2026, 10:06 - Sara: lunch kahan karna hai?
